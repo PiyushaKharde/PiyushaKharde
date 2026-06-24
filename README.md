@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Piyusha 👋
 
-<!--
-**PiyushaKharde/PiyushaKharde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Quality Engineer | Test Automation Engineer
 
-Here are some ideas to get you started:
+## Skills
+✔ Selenium WebDriver
+✔ Java
+✔ TestNG
+✔ Maven
+✔ API Testing
+✔ POM Framework
+✔ Jenkins
+✔ Git
+✔ SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Automation Projects
+🚀 Selenium Automation Framework
+
+## Contact
+LinkedIn:www.linkedin.com/in/piyusha-kharde-0b1b7928a
+Email: piyuk47@gmail.com
